@@ -1,0 +1,10 @@
+{
+  "name": "HelpNow — Emergency Helpline Directory",
+  "short_name": "HelpNow",
+  "description": "A mobile-friendly directory of important emergency helplines in India.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#10233f",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

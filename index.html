@@ -1,93 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<title>HelpNow – India Helpline Numbers</title>
-<meta name="claude:search" content="HelpNow is a quick-reference app of India helpline and emergency numbers. Search or filter by category (emergency, women and child, mental health, cyber safety, health, student), tap to call or copy a number, and star favourites. Looks like an emergency contacts directory.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>
-:root{--bg:#f6f7fb;--card:#fff;--tx:#14161f;--mut:#5d6375;--bd:#e3e6ef;--acc:#d92d3a;--acc2:#fff;--chip:#eceff7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1117;--card:#191c26;--tx:#f1f2f6;--mut:#a0a6b8;--bd:#2a2e3b;--acc:#ff4d5a;--acc2:#1a0507;--chip:#222634}}
-:root[data-theme="dark"]{--bg:#0f1117;--card:#191c26;--tx:#f1f2f6;--mut:#a0a6b8;--bd:#2a2e3b;--acc:#ff4d5a;--acc2:#1a0507;--chip:#222634}
-*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:720px;margin:0 auto;padding:16px}
-h1{font-size:22px;margin:4px 0 2px}.sub{color:var(--mut);font-size:14px;margin:0 0 14px}
-.sos{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--acc);color:var(--acc2);border-radius:18px;padding:16px 18px;text-decoration:none;margin-bottom:14px}
-.sos b{font-size:40px;line-height:1}.sos span{font-size:14px;opacity:.95}.sos .go{font-weight:700;background:var(--acc2);color:var(--acc);padding:10px 16px;border-radius:999px}
-input{width:100%;padding:13px 16px;border-radius:14px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:16px;margin-bottom:10px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:4px}
-.chip{flex:none;border:0;background:var(--chip);color:var(--tx);padding:9px 14px;border-radius:999px;font-size:14px;cursor:pointer}
-.chip.on{background:var(--acc);color:var(--acc2);font-weight:600}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px 16px;margin-bottom:10px}
-.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.nm{font-weight:650}.ds{color:var(--mut);font-size:14px;margin-top:2px}
-.num{font-size:24px;font-weight:750;margin:8px 0 10px;letter-spacing:.3px}
-.btns{display:flex;gap:8px}
-.btns a,.btns button{flex:1;text-align:center;text-decoration:none;border:1px solid var(--bd);background:var(--chip);color:var(--tx);padding:10px;border-radius:12px;font-size:15px;cursor:pointer}
-.btns a.call{background:var(--acc);color:var(--acc2);border-color:var(--acc);font-weight:650}
-.star{background:none;border:0;font-size:24px;cursor:pointer;color:var(--mut);line-height:1}.star.on{color:#f5a400}
-.tag{font-size:12px;color:var(--mut);margin-top:4px}
-.empty{text-align:center;color:var(--mut);padding:30px 0}
-.note{color:var(--mut);font-size:13px;margin:16px 0 28px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <meta name="description" content="HelpNow is a mobile-friendly directory of important emergency helplines in India.">
+  <title>HelpNow — Emergency help, one tap away</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root{--navy:#10233f;--blue:#2457d6;--ink:#17243a;--muted:#64748b;--bg:#f4f7fb;--card:#fff;--line:#e4eaf2;--red:#d92d20}
+    *{box-sizing:border-box}body{margin:0;font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+    header{background:linear-gradient(125deg,#10233f,#174a83);color:white;padding:26px max(20px,calc((100% - 1080px)/2)) 34px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:1.35rem;font-weight:800;letter-spacing:.2px}.tag{font-size:.8rem;color:#d9e7ff}
+    .hero{max-width:1080px;margin:30px auto 0}.hero h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.05;margin:0 0 12px}.hero p{max-width:620px;color:#d9e7ff;margin:0}
+    .emergency{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:#fff;color:#b42318;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:12px;box-shadow:0 8px 24px #07172e44}
+    main{max-width:1080px;margin:26px auto;padding:0 18px 50px}.notice{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;padding:12px 14px;border-radius:12px;font-size:.9rem;margin-bottom:20px}
+    .toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:220px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;background:white}.filters{display:flex;gap:8px;flex-wrap:wrap}
+    button{font:inherit;cursor:pointer}.filter{border:1px solid var(--line);background:white;color:var(--ink);padding:10px 13px;border-radius:999px}.filter.active{background:var(--navy);color:white;border-color:var(--navy)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 4px 14px #10233f08;display:flex;flex-direction:column;min-height:190px}
+    .cardtop{display:flex;justify-content:space-between;align-items:center;gap:8px}.category{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}.star{border:0;background:transparent;color:#94a3b8;font-size:1.35rem;padding:0}.star.saved{color:#e0a000}
+    .card h2{font-size:1.12rem;margin:12px 0 2px}.desc{color:var(--muted);font-size:.9rem;margin:0 0 15px;flex:1}.number{font-size:1.6rem;font-weight:850;letter-spacing:.02em}
+    .actions{display:flex;gap:8px;margin-top:12px}.call{background:var(--blue);color:white;text-decoration:none;text-align:center;padding:10px;border-radius:10px;flex:1;font-weight:750}.copy{border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px;color:var(--ink)}
+    .empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);background:white;border-radius:14px;border:1px solid var(--line)}
+    .sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:28px 0 12px}.sectionhead h2{margin:0;font-size:1.25rem}.small{font-size:.85rem;color:var(--muted)}
+    .savedlist{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:22px 18px;text-align:center;color:var(--muted);font-size:.85rem}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){header{padding:20px 18px 28px}.grid{grid-template-columns:1fr}.hero{margin-top:24px}.sectionhead{align-items:start;flex-direction:column}}
+  </style>
 </head>
 <body>
-<div class="wrap">
-<h1>🆘 HelpNow</h1>
-<p class="sub">India helpline numbers in one place. Tap to call, copy or star.</p>
-<a class="sos" href="tel:112"><div><b>112</b><br><span>National emergency: police, fire, ambulance</span></div><div class="go">Call now</div></a>
-<input id="q" type="search" placeholder="Search e.g. women, fraud, mental health" autocomplete="off">
-<div class="chips" id="chips"></div>
-<div id="list"></div>
-<p class="note">Numbers are for India and were checked against government sources in December 2026, but they can change. If a number doesn’t connect, dial 112. In immediate danger, always call 112 first.</p>
-</div>
+<header>
+  <div class="top"><div class="brand">🛟 HelpNow</div><div class="tag">India • Emergency directory</div></div>
+  <section class="hero"><h1>Help is closer<br>than you think.</h1><p>Find important emergency and support helplines in India. Search, save, or call with one tap.</p><a class="emergency" href="tel:112">☎ Call national emergency number · 112</a></section>
+</header>
+<main>
+  <div class="notice"><strong>In immediate danger?</strong> Call 112. HelpNow is an informational directory, not an emergency-response service. Do not delay contacting official services.</div>
+  <div class="toolbar"><input id="search" class="search" type="search" placeholder="Search helplines, e.g. police, cybercrime…" aria-label="Search helplines"><div id="filters" class="filters" aria-label="Filter categories"></div></div>
+  <div class="sectionhead"><h2>Helpline directory</h2><span class="small" id="count" aria-live="polite"></span></div>
+  <section id="directory" class="grid" aria-label="Helpline results"></section>
+  <div class="sectionhead"><h2>Saved contacts</h2><span class="small">Stored on this device</span></div>
+  <section id="saved" class="savedlist">Tap the ☆ on a helpline to save it here.</section>
+</main>
+<footer>HelpNow • Built as a student portfolio project • Always confirm numbers and service availability with official sources.</footer>
 <script>
-const DATA=[
-["Emergency","National Emergency (ERSS)","Police, fire and medical help from one number","112"],
-["Emergency","Police","Police control room","100"],
-["Emergency","Fire & Rescue","Fire and rescue services","101"],
-["Emergency","National Ambulance Service","Ambulance (also 108 in many states)","102"],
-["Emergency","Ambulance (108)","Emergency ambulance in many states","108"],
-["Emergency","Road Accident Emergency","Highway and road accident help","1073"],
-["Emergency","Disaster Management","Floods, earthquakes and other disasters","1078"],
-["Women & Child","Women Helpline","24/7 help for women in distress","181"],
-["Women & Child","Women in Distress (Police)","Works in some states","1091"],
-["Women & Child","NCW Helpline against Violence","National Commission for Women","7827170170"],
-["Women & Child","Childline","Child abuse, child labour, missing children","1098"],
-["Women & Child","Elderline","Senior citizens’ helpline","14567"],
-["Mental Health","Tele-MANAS","Free 24/7 mental health counselling (also 1800-891-4416)","14416"],
-["Mental Health","Tele-MANAS (toll-free)","Alternate toll-free number","1800-891-4416"],
-["Mental Health","Vandrevala Foundation","Emotional support and crisis counselling","9999666555"],
-["Mental Health","iCALL","Psychosocial helpline","02225521111"],
-["Safety & Cyber","Cyber Crime Helpline","Report online financial fraud right away","1930"],
-["Safety & Cyber","Narcotics Helpline (MANAS)","Report drug trafficking, seek help","1933"],
-["Student","UGC Anti-Ragging Helpline","Report ragging at colleges","18001805522"],
-["Citizen","Consumer Helpline","Consumer complaints and guidance","1915"],
-["Citizen","Voter Helpline","Election Commission queries","1950"]
+const helplines = [
+ {name:"National Emergency Number",number:"112",category:"Emergency",description:"Pan-India emergency assistance for police, fire and medical emergencies."},
+ {name:"Police",number:"100",category:"Emergency",description:"Police assistance. Where available, 112 is the unified emergency number."},
+ {name:"Fire Service",number:"101",category:"Emergency",description:"Fire and rescue assistance."},
+ {name:"Ambulance",number:"108",category:"Medical",description:"Ambulance and emergency medical assistance in participating states and UTs."},
+ {name:"Women Helpline",number:"1091",category:"Support",description:"Women in distress; availability and routing can vary by state."},
+ {name:"Child Helpline",number:"1098",category:"Support",description:"Help and protection services for children in need of care and protection."},
+ {name:"Cyber Crime Helpline",number:"1930",category:"Digital safety",description:"Report financial cyber fraud promptly; also report at cybercrime.gov.in."},
+ {name:"Senior Citizens Helpline",number:"14567",category:"Support",description:"Elderline support for senior citizens."}
 ];
-const CATS=["All","★ Saved"].concat([...new Set(DATA.map(d=>d[0]))]);
-let cat="All",q="",favs=[];
-try{favs=JSON.parse(localStorage.getItem("helpnow-favs")||"[]")}catch(e){favs=[]}
-const $=id=>document.getElementById(id);
-function save(){try{localStorage.setItem("helpnow-favs",JSON.stringify(favs))}catch(e){}}
-function fmt(n){return n.length==11&&n.startsWith("0")?n.slice(0,3)+"-"+n.slice(3):n.length==10?n.slice(0,5)+" "+n.slice(5):n}
-function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
-function chips(){$("chips").innerHTML=CATS.map(c=>`<button class="chip ${c==cat?"on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("")}
+const categories=["All",...new Set(helplines.map(x=>x.category))];
+let active="All", saved=JSON.parse(localStorage.getItem("helpnow-saved")||"[]");
+const directory=document.querySelector("#directory"), search=document.querySelector("#search");
+function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function renderFilters(){document.querySelector("#filters").innerHTML=categories.map(c=>`<button class="filter ${c===active?"active":""}" data-category="${esc(c)}">${esc(c)}</button>`).join("");}
 function render(){
-  const t=q.toLowerCase();
-  const rows=DATA.filter(d=>(cat=="All"||(cat=="★ Saved"?favs.includes(d[3]):d[0]==cat))&&(!t||(d[0]+" "+d[1]+" "+d[2]+" "+d[3]).toLowerCase().includes(t)));
-  $("list").innerHTML=rows.length?rows.map(d=>`<div class="card"><div class="top"><div><div class="nm">${esc(d[1])}</div><div class="ds">${esc(d[2])}</div><div class="tag">${esc(d[0])}</div></div><button class="star ${favs.includes(d[3])?"on":""}" data-f="${d[3]}" aria-label="Save">★</button></div><div class="num">${esc(fmt(d[3]))}</div><div class="btns"><a class="call" href="tel:${d[3]}">📞 Call</a><button data-cp="${d[3]}">Copy</button></div></div>`).join(""):`<div class="empty">${cat=="★ Saved"?"No saved numbers yet. Tap ★ on any card.":"No matching helplines."}</div>`;
+ const q=search.value.trim().toLowerCase();
+ const rows=helplines.filter(x=>(active==="All"||x.category===active)&&[x.name,x.number,x.category,x.description].join(" ").toLowerCase().includes(q));
+ document.querySelector("#count").textContent=`${rows.length} of ${helplines.length} contacts`;
+ directory.innerHTML=rows.length?rows.map(x=>{const id=helplines.indexOf(x);return `<article class="card"><div class="cardtop"><span class="category">${esc(x.category)}</span><button class="star ${saved.includes(id)?"saved":""}" data-save="${id}" aria-label="${saved.includes(id)?"Remove saved contact":"Save contact"}">${saved.includes(id)?"★":"☆"}</button></div><h2>${esc(x.name)}</h2><p class="desc">${esc(x.description)}</p><div class="number">${esc(x.number)}</div><div class="actions"><a class="call" href="tel:${esc(x.number)}">Call now</a><button class="copy" data-copy="${id}">Copy</button></div></article>`}).join(""):'<div class="empty">No helplines match your search.</div>';
+ renderSaved();
 }
-document.addEventListener("click",e=>{
-  const c=e.target.closest("[data-c]");if(c){cat=c.dataset.c;chips();render();return}
-  const f=e.target.closest("[data-f]");if(f){const n=f.dataset.f;favs=favs.includes(n)?favs.filter(x=>x!=n):favs.concat(n);save();render();return}
-  const p=e.target.closest("[data-cp]");if(p){const n=p.dataset.cp;
-    const done=()=>{p.textContent="Copied ✓";setTimeout(()=>p.textContent="Copy",1400)};
-    try{navigator.clipboard.writeText(n).then(done,()=>{p.textContent=n})}catch(err){p.textContent=n}}
-});
-$("q").addEventListener("input",e=>{q=e.target.value;render()});
-chips();render();
+function renderSaved(){const box=document.querySelector("#saved");const items=saved.map(i=>helplines[i]).filter(Boolean);box.innerHTML=items.length?items.map(x=>`<div style="display:flex;justify-content:space-between;gap:12px;padding:7px 0"><span><strong>${esc(x.name)}</strong> · ${esc(x.number)}</span><a href="tel:${esc(x.number)}">Call</a></div>`).join(""):"Tap the ☆ on a helpline to save it here.";}
+document.querySelector("#filters").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(!b)return;active=b.dataset.category;renderFilters();render();});
+search.addEventListener("input",render);
+directory.addEventListener("click",async e=>{const s=e.target.closest("[data-save]"),c=e.target.closest("[data-copy]");if(s){const i=Number(s.dataset.save);saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];localStorage.setItem("helpnow-saved",JSON.stringify(saved));render();}if(c){const x=helplines[Number(c.dataset.copy)];try{await navigator.clipboard.writeText(x.number);c.textContent="Copied";setTimeout(()=>c.textContent="Copy",1200);}catch{alert("Number: "+x.number);}}});
+renderFilters();render();
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 </script>
 </body>
 </html>
